@@ -1,0 +1,18 @@
+# Upgrading OpenDocMan
+## Things You Need to Do to Upgrade OpenDocMan
+* [Download](http://www.opendocman.com/download/) the latest release of OpenDocMan.
+* Unzip the downloaded file to a folder inside your web server.
+* Print this page out so you have it handy during the installation.
+* ALWAYS backup your database, documents repository, and opendocman software BEFORE YOU UPGRADE. You have been warned!!!
+
+## 2 Minute Upgrade
+
+1. Download and unzip the lastest OpenDocMan package, if you haven't already.
+1. Rename your current “old” version of opendocman (ex. mv opendocman opendocman_old). You will need a few values from the old config.php file (but not the config file itself since opendocman creates a new config).
+1. Place the “new” OpenDocMan software folder in the desired location on your web server and give it the name of your “old” folder (ex. 'mv opendocman-1.2.6.x opendocman).
+1. Make sure the new files have the proper ownership and permissions that match your old folder.
+1. Run the OpenDocMan installation script by accessing the opendocman folder URL in a web browser.
+1. Fill out the necessary form fields during the installer. Refer to your old opendocman config.php file for some of the values needed for the upgrade.
+1. When you get to the last page, you click on the upgrade link that matches your version (or the closest version that is greater than your current).
+1. This will then execute any database updates and you should then be able to visit your site and login usual.
+
