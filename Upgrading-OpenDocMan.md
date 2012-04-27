@@ -16,3 +16,8 @@
 1. When you get to the last page, you click on the upgrade link that matches your version (or the closest version that is greater than your current).
 1. This will then execute any database updates and you should then be able to visit your site and login usual.
 
+### Notes
+There may be a situation where you get to the last page of the installer and you don't see your version listed as an upgradeable path (ex. you have 1.2.5.4, but you only see upgrades for 1.2.5.3, and 1.2.5.7). In these cases, it means that between 1.2.5.3 and 1.2.5.6 there were no other database changes. In this case, the closest upgrade to click on would be 1.2.5.7.
+
+In simple terms, if you seen an upgrade for 1.2.5.3, and you are running 1.2.5.4, then you already have the database updates needed for 1.2.5.3 so you would then choose the upgrade above your version.
+
