@@ -1,8 +1,8 @@
 Welcome to the opendocman wiki!
 # Getting Started with OpenDocMan™
 
-* [Getting Started with OpenDocMan](https://github.com/logicalarts/opendocman/wiki/Getting-Started-with-OpenDocMan)
-* [Upgrading OpenDocMan](https://github.com/logicalarts/opendocman/wiki/Upgrading-OpenDocMan)
+* [Getting Started with OpenDocMan](https://github.com/opendocman/opendocman/wiki/Getting-Started-with-OpenDocMan)
+* [Upgrading OpenDocMan](https://github.com/opendocman/opendocman/wiki/Upgrading-OpenDocMan)
 * OpenDocMan In Your Language
 * FAQ New To OpenDocMan
 
