@@ -10,6 +10,7 @@ Welcome to the opendocman wiki!
 
 * Plug-in Development Introduction
 * OpenDocMan™ Plug-in API
+* [OpenDocMan™ Themes](https://github.com/opendocman/opendocman/wiki/Themes)
 
 # OpenDocMan 1.2.6+ Information
 
