@@ -8,9 +8,8 @@ The best way to start off with OpenDocMan themes is to customize one of the incl
 ## Creating a New Theme
 * If you are interested in creating a new theme from scratch:
 * Create a new theme folder (ex. templates/mynewtheme)
-* Create the header.tpl file - This should contain all of your HTML starting with <code><!DOCTYPE html>
-* </code> but should not include the <code></body></code> tag (which will be included in your footer.tpl file)
-* Create the footer.tpl file - This should contain the footer area of your site that displays below the OpenDocMan content and should include <code></body></code> and <code></html></code> tags.
+* Create the header.tpl file - This should contain all of your HTML starting with `<!DOCTYPE html>` but should not include the `</body>` tag (which will be included in your footer.tpl file)
+* Create the footer.tpl file - This should contain the footer area of your site that displays below the OpenDocMan content and should include `</body>` and `</html>` tags.
 * When creating your own header.tpl file make sure to copy the line that is commented in the templates/default/header.tpl file. This will make sure that the common template files are loaded.
 
 ## Accessing Variables Inside Your Template
