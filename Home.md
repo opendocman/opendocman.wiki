@@ -12,9 +12,9 @@ Welcome to the opendocman wiki!
 * OpenDocMan™ Plug-in API
 * [OpenDocMan™ Themes](https://github.com/opendocman/opendocman/wiki/Themes)
 
-# OpenDocMan 1.2.6+ Information
+# OpenDocMan 1.3.4+ Information
 
-* OpenDocMan Version 1.2.6+ Features
+* OpenDocMan Version 1.3.4+ Features
 * OpenDocMan Support Forums
 * OpenDocMan Download
 
